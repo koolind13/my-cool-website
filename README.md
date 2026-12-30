@@ -34,20 +34,6 @@ Although it was kinda boring sometimes throughout the 13 or so hours I worked on
 
 ---
 
-### car
-The best part about this site is that you get a cool car cursor. It's just `<pre>` text, so here's the ASCII:
-
-```text
-  ／l、
-（ﾟ､ ｡ ７
-  l  ~ヽ
-  じしf_,)ノ
-```
-
-> Fun fact: There are 124(ish) images per page. They are all in the exact same positions (im sorry im lazy 😭).
-
----
-
 ## How It Was Made
 
 - **Languages:** HTML, CSS, and JavaScript (no external libraries!)
