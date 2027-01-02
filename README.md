@@ -77,7 +77,7 @@ Since this is a static site with no dependencies, running it is super easy:
 
 ## Future Plans & Contributions
 
-- **Future plan(s):** I'm planning to convert the SVGs into 3D objects with one pixel of depth that tilt to face the cursor. If anybody knows how to do this without completely tanking my performance, please email me or message me on Slack or Discord.
+- **Future plan(s):** I wanna make the SVGs into 3D objects with a pixel of depth that tilt to face the cursor. If anybody knows how to do this without completely tanking my performance, please email me or message me on Slack or Discord (both @koolind).
 - **Ideas?** If you have suggestions for what I can add to my website, email me at `koolind13@gmail.com`. Responses will take 1–2 business years.
 
 ---
