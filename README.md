@@ -10,7 +10,7 @@
 [![Github!](https://img.shields.io/badge/github-repo-blue?logo=github)](#)
 [![GitHub Repo stars](https://img.shields.io/github/stars/koolind13/my-cool-website)](#)
 
-**Live Demo:** Check out the website on [GitHub Pages](https://koolind13.github.io/my-cool-website/)!  
+**Live Demo:** Check out the website on [koolind.xyz](koolind.xyz) (will be down in ~1 year) or my [GitHub Pages](https://koolind13.github.io/my-cool-website/)!  
 
 **Made for:** [Hack Club Phantom](https://phantom.hackclub.com)
 
